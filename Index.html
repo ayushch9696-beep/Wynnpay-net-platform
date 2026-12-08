@@ -639,22 +639,4 @@
             // Show success message
             alert("OTP Sent Successfully!");
             
-            // Start 1-minute timer
-            startTimer();
-        }
-
-        // Start 1-minute timer
-        function startTimer() {
-            const timerElement = document.getElementById('modal-timer');
-            const countdownElement = document.getElementById('timer-countdown');
-            const sendBtn = document.getElementById('modal-send-otp-btn');
-
-            // Reset timer
-            if (timerInterval) {
-                clearInterval(timerInterval);
-                timerInterval = null;
-            }
-
-            timerSeconds = 60;
-            isTimerRunning = true;
-            timerElement.cl
+            
